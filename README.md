@@ -57,7 +57,7 @@ Building **@nodestudio**, **@sprintflow** and **@rephood** — currently ML/GenA
 ---
 
 ### 👁️ Profile Views
-[![](https://komarev.com/ghpvc/?username=iamkaifyyy&icon=3&color=8)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=iamkaifyyy&label=Profile%20Views&color=blueviolet&style=flat)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
