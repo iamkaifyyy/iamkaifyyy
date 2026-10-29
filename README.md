@@ -2,6 +2,8 @@
 
 # Kaifyyy
 
+# AI Engineer - backend dev
+
 # About Me:
 
 Building **@nodestudio**, **@sprintflow** and **@rephood** — currently ML/GenAI Intern @ **Amigo India**, previously SDE Intern @ **RevLabz Solutions**. I work across AI/ML and Web3 (ref `AIML ~ Web3`), I'm fintech obsessed, I ship code, and I lift heavy in between. 
