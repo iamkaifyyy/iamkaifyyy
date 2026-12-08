@@ -6,7 +6,7 @@
 
 # About Me:
 
-Building **@nodestudio**, **@sprintflow** and **@rephood** — currently ML/GenAI Intern @ **Amigo India**, previously SDE Intern @ **RevLabz Solutions**. I work across AI/ML and Web3 (ref `AIML ~ Web3`), I'm fintech obsessed, I ship code, and I lift heavy in between. 
+Building **@nodestudio**, **@sprintflow** and **@rephood** — currently AI Engineer @ **Amigo India**, previously SDE Intern @ **RevLabz Solutions**. I work across AI/ML and Web3 (ref `AIML ~ Web3`), I'm fintech obsessed, I ship code, and I lift heavy in between. 
 
 <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmVnbGUwZXpndmJtODFzaG5hZ2diYjgxNjIxczc0MWk0YmQ0dDg1eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/5PhphKlJ85AE9ibO9Y/giphy.gif" width="400" />
 
