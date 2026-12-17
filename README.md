@@ -2,11 +2,11 @@
 
 # I'm Kaify
 
-<h1 align="center" style="font-size: 48px;">凱菲</h1>
+<h1 align="center">凱菲</h1>
+
+<h2 align="center">AI Engineer / Web3 / Backend Dev</h2>
 
 <img src="https://media.giphy.com/media/YN9KrctImyEjVWlSnp/giphy.gif" width="400" />
-
-**AI Engineer / Web3/ Backend Dev**
 
 </div>
 
