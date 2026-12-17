@@ -1,8 +1,8 @@
  <div align="center">
 
-# I'm Kaify 👋
+# I'm Kaify
 
-### 凱菲
+###<h1 align="center" style="font-size: 48px;">凱菲</h1>
 
 <hr>
 
