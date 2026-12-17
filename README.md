@@ -4,11 +4,9 @@
 
 <h1 align="center" style="font-size: 48px;">凱菲</h1>
 
-
 <img src="https://media.giphy.com/media/YN9KrctImyEjVWlSnp/giphy.gif" width="400" />
 
-
-**AI Engineer / Web3 Developer / Backend Developer**
+**AI Engineer / Web3/ Backend Dev**
 
 </div>
 
