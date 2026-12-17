@@ -1,69 +1,36 @@
 <div align="center">Kaifyyy
 AI Engineer · Backend Developer · Web3
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=7C9CFF&center=true&vCenter=true&width=560&lines=Building+AI-powered+products;Engineering+backend+systems;Exploring+Web3+%26+fintech" alt="Typing intro" /><a href="https://ynzstudio.vercel.app/"><img src="https://img.shields.io/badge/ynzStudio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="mailto:mkaifm728@gmail.com"><img src="https://img.shields.io/badge/Contact-Open%20to%20Work-222222?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<img src="https://media.gifdb.com/grimmjow-attacking-ichigo-from-air-wiq7cyyzrc3o7067.gif" width="300" alt="Grimmjow" /></div>About
-GTM @ ynzStudio · Previously AI Engineer @ Amigo India · SWE Intern @ RevLabz Solutions.
 
-Building NodeStudio, ElnaTerminal & Arc. Fintech obsessed. I ship code, listen to music & lift heavy in between.
-Projects
-Project	What it does
-LuminaDeFi	Solana prediction-market DEX with AMMs for outcome shares and probability volatility.
-NodeStudio	Visual workflow builder with 15+ custom nodes and Node.js DAG validation.
-Atlas	No-code autonomous crypto agent for BTC, SOL & ETH, with order execution and PnL tracking.
-Odyssey	BIP-39 Web3 wallet for Bitcoin, Solana & Ethereum.
-ynzStudio	AI- and Web3-native development studio.
-Stack
-<details>
-<summary><b>Frontend</b></summary>
-<br/>
-<img src="https://img.shields.io/badge/Next.js-111111?style=flat&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-</details>
-<details>
-<summary><b>Backend & Data</b></summary>
-<br/>
-<img src="https://img.shields.io/badge/Bun-000000?style=flat&logo=bun&logoColor=white" />
-<img src="https://img.shields.io/badge/Hono-E36002?style=flat&logo=hono&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white" />
-<img src="https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat&logo=firebase&logoColor=white" />
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white" />
-</details>
-<details>
-<summary><b>AI, Web3 & Tools</b></summary>
-<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Solana-9945FF?style=flat&logo=solana&logoColor=white" />
-<img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white" />
-<img src="https://img.shields.io/badge/Solidity-363636?style=flat&logo=solidity&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazonwebservices&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-</details>GitHub
-<div align="center">
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=iamkaifyyy&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamkaifyyy&layout=compact&theme=tokyonight&hide_border=true" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=iamkaifyyy&theme=tokyo-night&hide_border=true" width="100%" />
-<img src="https://raw.githubusercontent.com/iamkaifyyy/iamkaifyyy/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
-</div>Connect
-<div align="center">
-<a href="https://www.linkedin.com/in/iamkaifyyy"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://x.com/iamkaifyyy"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-<a href="mailto:mkaifm728@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://mastodon.social/@Mohd_Kaif"><img src="https://img.shields.io/badge/Mastodon-Follow-6364FF?style=for-the-badge&logo=mastodon&logoColor=white" /></a>
-<br/><br/>
-<img src="https://komarev.com/ghpvc/?username=iamkaifyyy&label=PROFILE%20VIEWS&color=7C3AED&style=flat" />
-<br/><br/>
-**Open to interesting roles, collaborations & conversations.**
+LinkedIn · X · Email · ynzStudio
+</div>About
+I'm a computer science student focused on building software across AI, backend systems and Web3. Currently working on go-to-market at ynzStudio.
+
+Previously, I worked as an AI Engineer at Amigo India and a Software Engineering Intern at RevLabz Solutions.
+
+Outside work: fintech, music and lifting.
+Selected Projects
+LuminaDeFi
+A prediction-market DEX on Solana, built with Anchor. Uses a constant-product AMM for YES/NO shares and a second pool for trading probability volatility.
+NodeStudio
+A visual workflow editor for building connected pipelines. Includes 15+ custom node types and a Node.js backend that validates workflow graphs using Kahn's algorithm.
+Atlas
+A no-code autonomous agent for crypto markets. Supports BTC, SOL and ETH, with order execution, PnL tracking and transaction ledgers.
+Odyssey
+A multi-chain wallet for Bitcoin, Solana and Ethereum, using BIP-39 mnemonic phrases to generate wallet keys.
+ynzStudio
+An AI- and Web3-focused development studio building software and products.
+Technologies
+Languages: TypeScript, JavaScript, Python, Rust, Solidity
+Frontend: React, Next.js, React Native
+Backend: Node.js, Bun, Hono, NestJS, Express, GraphQL
+Data: PostgreSQL, MongoDB, Firebase, Supabase
+Web3: Solana, Ethereum
+Tools: Docker, AWS, Linux, Git
+Experience
+- GTM — ynzStudio · Present
+- AI Engineer — Amigo India
+- Software Engineering Intern — RevLabz Solutions
+<div align="center"><img src="https://media.gifdb.com/grimmjow-attacking-ichigo-from-air-wiq7cyyzrc3o7067.gif" width="260" alt="Grimmjow from Bleach" />I ship code, listen to music, and lift heavy in between.
 </div>
 
     To pick up a draggable item, press the space bar.
