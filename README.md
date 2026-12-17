@@ -6,7 +6,7 @@
 
 <hr>
 
-<img src="https://media.giphy.com/media/YN9KrctImyEjVWlSnp/giphy.gif" width="100%" />
+<img src="https://media.giphy.com/media/YN9KrctImyEjVWlSnp/giphy.gif" width="400" />
 
 <hr>
 
